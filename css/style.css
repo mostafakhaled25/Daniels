@@ -1,0 +1,480 @@
+/* -----------------------global style */
+html {
+  scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: montserrate;
+  src: url("../Montserrat/Montserrat-VariableFont_wght.ttf");
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+p {
+    line-height: 1.6;
+    font-size: 15px;
+    color: #748182;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: montserrate;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+span,
+a {
+  display: inline-block;
+}
+
+a {
+  text-decoration: none;
+}
+
+/*-------------------header and navbar */
+header.main {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../images/bg.jpg");
+  background-position: center;
+  background-size: cover;
+}
+.navbar-nav .nav-link.active{
+  color: white;
+
+}
+body:not(:has(a[href="#home"].active)) .navbar{
+ background-color: white;
+ box-shadow: 0 2px 15px 6px rgb(230, 225, 225);
+} 
+body:not(:has(a[href="#home"].active)) .navbar ul a{
+  color: black;
+}
+body:not(:has(a[href="#home"].active)) .navbar-nav .nav-link::after{
+  background-color: black;
+}
+body:not(:has(a[href="#home"].active)) .navbar-brand {
+  color: black;
+}
+body:not(:has(a[href="#home"].active)) .navbar-toggler i {
+ color: black !important;
+}
+
+.navbar-nav .nav-link {
+  color: white;
+  position: relative;
+  font-weight: 400;
+  font-size: 14px;
+}
+.navbar-nav .nav-link::after{
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: white;
+  bottom: 4%;
+  left: 13%;
+  transition: all 0.5s;
+}
+.navbar-nav .nav-link.active::after{
+  width: 75%;
+}
+.navbar-brand {
+  color: white;
+  font-family: montserrate;
+  letter-spacing: 1px;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.navbar-brand:hover {
+  color: white;
+}
+
+header h5 {
+  font-size: 50px;
+  font-weight: 800;
+}
+
+.caption span {
+  font-size: 60px;
+  line-height: 72px;
+  font-weight: 200;
+}
+
+.caption span:last-child {
+  font-weight: 400;
+}
+
+ @media screen and (max-width : 767px){
+  .navbar .navbar-collapse{
+    text-align: center;
+    background-color: white;
+    height: 100%;
+  }
+  .navbar-nav .nav-link.active{
+  color: black;
+
+}
+   .navbar .navbar-collapse ul a{
+    color: black;
+   }
+   .navbar-nav .nav-link::after{
+    background-color: black;
+    left: 45%;
+    bottom: 17% ;
+   }
+   .navbar-nav .nav-link.active::after{
+    width: 10%;
+   }
+   .caption span {
+    font-size: 25px;
+   }
+   header.main {
+  background-position: unset;
+ }}
+  @media screen and (min-width : 640px) and (max-width : 992px){
+   .navbar-nav .nav-link::after{
+    left: 45% ;
+    bottom: 17% ;
+   }
+ }
+   @media screen and (min-width : 768px) and (max-width : 992px){
+    .navbar-nav .nav-link::after{
+    left: 10% ;
+   }
+   .navbar-collapse ul{
+    column-gap: 10px !important;
+   }
+   }
+
+.animi::after {
+  content: "";
+  animation-name: move;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+}
+@keyframes move{10%{content:"Larry Daniels|"}11%{content:"Larry Daniel|"}12%{content:"Larry Danie|"}13%{content:"Larry Dani|"}14%{content:"Larry Dan|"}15%{content:"Larry Da|"}16%{content:"Larry D|"}17%{content:"Larry |"}18%{content:"Larry|"}19%{content:"Larr|"}20%{content:"Lar|"}21%{content:"La|"}22%{content:"L|"}23%{content:"|"}24%{content:"D|"}25%{content:"De|"}26%{content:"Dev|"}27%{content:"Deve|"}28%{content:"Devel|"}29%{content:"Develo|"}30%{content:"Develop|"}31%{content:"Develope|"}32%{content:"Developer|"}43%{content:"Developer|"}44%{content:"Develope|"}45%{content:"Develop|"}46%{content:"Develo|"}47%{content:"Devel|"}48%{content:"Deve|"}49%{content:"Deve|"}50%{content:"Dev|"}51%{content:"De|"}52%{content:"D|"}53%{content:"|"}54%{content:"D|"}55%{content:"De|"}56%{content:"Des|"}57%{content:"Dese|"}58%{content:"Desei|"}59%{content:"Deseig|"}60%{content:"Deseign|"}61%{content:"Deseigne|"}62%{content:"Deseigner|"}73%{content:"Deseigner|"}74%{content:"Deseigne|"}75%{content:"Deseign|"}76%{content:"Deseig|"}77%{content:"Desei|"}78%{content:"Dese|"}79%{content:"Des|"}80%{content:"De|"}81%{content:"D|"}82%{content:"|"}83%{content:"L|"}84%{content:"La|"}85%{content:"Lar|"}86%{content:"Larr"}89%{content:"Larry|"}90%{content:"Larry |"}91%{content:"Larry Da|"}92%{content:"Larry Dan|"}93%{content:"Larry Dani|"}94%{content:"Larry Danie|"}95%{content:"Larry Daniel|"}96%{content:"Larry Daniels|"}100%{content:"Larry Daniels|"}}
+
+.caption h1 {
+  font-weight: 200;
+  font-size: 3rem;
+  line-height: 1.2;
+  letter-spacing: 4px;
+}
+.social li {
+  font-size: 14px;
+  width: 35px;
+  height: 35px;
+  line-height: 35px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* ------------------------about---------------- */
+.content h3{
+  font-weight: 800;
+  font-size: 30px;
+  margin: 0;
+}
+.content span{
+    color: #999;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.content p{
+      line-height: 1.6;
+    font-size: 15px;
+    color: #748182;
+}
+.hero:after {
+    content: "";
+    width: 80%;
+    height: 80%;
+    background-image: url("../images/dots.png");
+    background-repeat: repeat;
+    position: absolute;
+    bottom: -5%;
+    left: -6%;
+    z-index: -1;
+   
+}
+.progress, .progress-stacked{
+    height: 1.5rem !important;
+} 
+.progress{
+     box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+  background-color: #f7f7f7;
+  
+}
+.content .progress h6, span{
+  font-size: 13px;
+}
+.content .progress span{
+  margin-top: 2.5px;
+  font-size: 12px;
+}
+.btns a{
+  border: 1px solid black;
+  padding: 10px 25px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+.btns a:first-child{
+      background: #1c1c1c;
+    color: #eee;
+    transition: all 0.5s;
+}
+.btns a:first-child:hover{
+background-color: white;
+color: black;
+}
+.btns a:last-child{
+  background-color: white;
+  color: black;
+      transition: all 0.5s;
+}
+.btns a:last-child:hover{
+        background: #1c1c1c;
+    color: #eee;
+}
+/* ------------------------services---------------- */
+.section-head h3 {
+    font-weight: 900;
+    font-size: 40px;
+    position: relative;
+    display: inline-block;
+    z-index: 4;
+}
+.section-head h3:after {
+    content: "";
+    width: 100%;
+    height: 30px;
+    background-image: url("../images/dots.png");
+    background-repeat: repeat;
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    z-index: -1;
+}
+section.services{
+  background-color: #f7f7f7;
+}
+section .icon{
+    font-size: 30px;
+    margin-bottom: 20px;
+    width: 70px;
+    margin: 0 auto;
+    height: 70px;
+    line-height: 70px;
+    background: #f4f4f4;
+    border-radius: 50%;
+    transition: all 0.5s;
+}
+.text h4{
+    margin-bottom: 15px;
+    font-weight: 800;
+    font-size: 18px;
+}
+.text p{
+    word-spacing: 2px;
+    font-size: 14px;
+}
+.item:hover .icon{
+  background-color: #1c1c1c;
+  color: white;
+}
+.overlay h4{
+  font-weight: 700;
+  font-size: 13px;
+}
+.overlay .over-icon i{
+  color: white;
+   font-size: 14px;
+  width: 30px;
+  height: 30px;
+  line-height: 35px;
+  border-radius: 50%;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+}
+.overlay{
+  position: absolute;
+  inset: 1.5%;
+  background-color: rgba(255, 255, 255, 0.95);
+  opacity: 0;
+  transition: all 0.5s;
+}
+.image:hover .overlay{
+  opacity: 1;
+}
+.overlay .over-icon i:hover{
+  background-color: white;
+  color: black;
+}
+/* ------------------------portfolio---------------- */
+.nav-pills .nav-link.active{
+background-color: white;
+ color: black;
+    font-weight: 700;
+    font-size: 16px;
+    
+}
+.nav-pills .nav-link{
+  color: black;
+  font-weight: 700;
+  font-size: 16px;
+  position: relative;
+}
+.nav-pills .nav-link::after{
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  background-color: black;
+  bottom: 0;
+  left: 20%;
+  transition: all 0.3s;
+  
+}
+.nav-pills .nav-link.active::after {
+  width: 60%;
+}
+/* ------------------------testmonial---------------- */
+.carousel-item img{
+  width: 100px;
+  height: 100px;
+}
+section.testmonial{
+  background-color: #f7f7f7;
+}
+.carousel-indicators [data-bs-target]{
+  width: 10px ;
+  height: 10px ; 
+  background-color:#869791 ;
+}
+section.testmonial h6{
+  font-weight: 600;
+  margin: 0;
+}
+section.testmonial span{
+    color: #888;
+    font-size: 12px;
+    font-weight: 600;
+}
+.carousel-indicators button:not(.active):hover{
+ background-color:#3a4641 ;
+}
+.status .itm i, h3{
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 33px;
+}
+section.team{
+  background-color: #f7f7f7;
+}
+section.team .itm-img{
+  background-color: rgba(52, 52, 52, .8);
+}
+.img-text h4{
+  font-size: 25px;
+}
+.img-text h5{
+  font-size: 20px;
+}
+.overlay .icon-ov i{
+  color: white;
+  font-size: 14px;
+  width: 40px;
+  height: 40px;
+  line-height: 35px;
+  border-radius: 50%;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+}
+.itm-img .overlay{
+  transform: rotatey(180deg);
+  background-color: rgba(255, 255, 255, 0.95);
+   transition: all 0.6s;
+}
+.team-image:hover .overlay{
+  opacity: 1;
+  transform: rotatey(360deg);
+ 
+}
+.team-image img{
+  transition: all 0.6s;
+}
+.team-image:hover img{
+  transform: scale(1.2);
+}
+.itm-img:hover .overlay{
+  opacity: 1;
+   transform: rotatey(360deg);
+}
+.overlay .icon-ov i:hover{
+  background-color: white;
+  color: black;
+}
+.itcont .icons i{
+    font-size: 25px;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    background: #f4f4f4;
+    border-radius: 50%;
+    transition: all 0.5s;
+}
+.itcont:hover .icons i{
+  background-color: #1c1c1c;
+  color: white;
+}
+.contact .form input[type="text"],
+.contact .form input[type="email"],
+.contact .form textarea {
+    width: 100%;
+    border: 0;
+    border-radius: 5px;
+    padding: 10px;
+    background: #f4f4f4;
+    outline-style: none;
+  }
+  .contact .form textarea {
+    height: 160px;
+    max-height: 160px;
+    max-width: 100%;
+  }
+  .submit .buton {
+    padding: 10px 40px;
+    background: #1c1c1c;
+    color: #eee;
+    font-size: 13px;
+    transition: all 0.5s;
+    border: 1px solid #1c1c1c;
+}
+  .submit .buton:hover{
+    background-color: white;
+    color: #1c1c1c;
+  }
+  footer {
+    background: #1c1c1c;
+}
+  footer p {
+    font-size: 13px;
+    word-spacing: 2px;
+}
